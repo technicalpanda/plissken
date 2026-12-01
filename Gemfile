@@ -11,6 +11,6 @@ group :development do
   gem "rubocop", "~> 1.93"
   gem "rubocop-performance", "~> 1.27"
   gem "rubocop-rake", "~> 0.7"
-  gem "rubocop-rspec", "~> 3.10"
+  gem "rubocop-rspec", "~> 3.11"
   gem "simplecov", "~> 0.22", require: false
 end
